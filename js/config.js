@@ -30,7 +30,7 @@ const SHOW_INSTRUCTION_EVERY_TIME = false;
 
 
 //я понимаю что очень легко зайцти на этот сайт  но это защита от всяких дурачков
-const ACCESS_PASSWORD = 'yes';
+const ACCESS_PASSWORD = 'yesyes';
 
 
 
