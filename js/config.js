@@ -29,7 +29,7 @@ const SHOW_INSTRUCTION_EVERY_TIME = false;
 // Оставь пустую строку '', чтобы отключить защиту.
 
 
-//я понимаю что очень легко зайцти на этот сайт  но это защита от всяких дурачков
+//я понимаю что очень легко зайцти на этот сайт но это защита от всяких дурачков
 const ACCESS_PASSWORD = 'да';
 
 
@@ -102,10 +102,10 @@ const QR_URLS = [
     'https://drive.google.com/file/d/1a6j1xS6iQMWMbQo7AyyhxTOURg6Tgb1I/view?usp=sharing',
     'https://drive.google.com/file/d/1Af4NADxvEMpFvcKsTz-zkP6bDwJ3425E/view?usp=sharing',
     'https://drive.google.com/file/d/1XwJxFSkE_5x3McV4-JaNGtyb84tLrbV4/view?usp=sharing',
-    'https://drive.google.com/file/d/1nPkPhgRpF3KhzpBGNydtadMX0EWwyng0/view?usp=sharing', // 25
+    'https://drive.google.com/file/d/1Y7hRs6AHYHisEHT_P0ZdPG-07E9JUe6t/view?usp=sharing', // 25
     'https://drive.google.com/file/d/1K72m2_P3AtK8M4aLQb8HjFFt1jnE-rMh/view?usp=sharing',
     'https://drive.google.com/file/d/1DSwEgkyh2WrGPjoBUGtfqX_fykof8kem/view?usp=sharing',
-    'https://drive.google.com/file/d/1Y7hRs6AHYHisEHT_P0ZdPG-07E9JUe6t/view?usp=sharing',
+    'https://drive.google.com/file/d/1nPkPhgRpF3KhzpBGNydtadMX0EWwyng0/view?usp=sharing', // 28
     'https://drive.google.com/file/d/1Ku-DtMYg2AlPhhkiU6OsSHndf7fAEOl5/view?usp=sharing',
     'https://drive.google.com/file/d/1SxI9X0-nCySbrRhRSetU0nDM4MfuvQAO/view?usp=sharing', // 30
 ];
